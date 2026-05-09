@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_BorrowRecord.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_ReservationRepository.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_Book.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_CommandExecutor.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_ReportService.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_Database.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_NotificationService.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_ReservedState.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_MembershipType.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_BookState.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_AvailableState.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_BorrowRecordRepository.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_ReserveCommand.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_Librarian.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_GuestMembership.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_User.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_Notification.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_BorrowCommand.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_SpecialEditionDecorator.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_BookRepository.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_RecommendedBookDecorator.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_UserRepository.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_BookDecorator.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/SmartLibraryManagementSystem.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_LibraryService.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_StudentMembership.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_FeaturedBookDecorator.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_Command.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_ReturnCommand.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_Reservation.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_FacultyMembership.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_BorrowedState.java</file>
+            <file>file:/C:/Users/DELL/Documents/NetBeansProjects/SmartLibraryManagementSystem/src/smartlibrarymanagementsystem/K2557703_CancelReservationCommand.java</file>
+        </group>
+    </open-files>
+</project-private>
